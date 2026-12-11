@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Srimathi K</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=MERN+Stack+Developer;React.js+%7C+Node.js+%7C+MongoDB;Building+Clean,+Scalable+Web+Apps" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=React.js+Developer;MERN+Stack+Developer;Full+Stack+Developer" alt="Typing SVG" />
 </p>
 
 <p align="center">
