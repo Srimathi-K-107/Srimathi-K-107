@@ -1,150 +1,120 @@
 
-<div align="center">
+<!-- PROFILE HEADER -->
 
-<img src="./hero.svg" width="100%" alt="Srimathi - Full Stack Developer"/>
+<h1 align="center">Hi 👋, I'm Srimathi K</h1>
 
-<br/>
+<h3 align="center">
+  MERN Stack Developer | Full Stack Web Developer
+</h3>
 
-### Full Stack Developer | MERN Stack Developer
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Modern+Web+Applications;Passionate+MERN+Stack+Developer;Turning+Ideas+Into+Reality;Always+Learning+%26+Growing" alt="Typing SVG" />
+</p>
 
-Building modern web applications with clean code and meaningful user experiences.
-
-<br/>
-
-<a href="https://github.com/Srimathi-107">
-  <img src="https://img.shields.io/badge/GitHub-Srimathi--107-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-</a>
-<a href="https://www.linkedin.com/in/srimathi-mern-stack-developer/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-</a>
-
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Srimathi-107&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+</p>
 
 ---
 
-<img src="./about-life.svg" width="100%" alt="About Me"/>
+<!-- ABOUT ME -->
 
 ## 👩‍💻 About Me
 
-- 🎓 Computer Science and Engineering graduate (2026).
-- 💻 Aspiring Full Stack Developer specializing in the MERN stack.
-- 🌱 Continuously learning and improving my development skills.
-- ⚡ Interested in building scalable, responsive and user-friendly web applications.
-- 🎯 Focused on writing clean, maintainable and efficient code.
-- 🤝 Open to entry-level opportunities and collaborations.
+- 🎓 Computer Science and Engineering Graduate (2026).
+- 💻 Passionate about building modern web applications using the MERN stack.
+- 🚀 Interested in developing responsive, scalable and user-friendly applications.
+- 🌱 Continuously learning and improving my full-stack development skills.
+- 🔍 Exploring REST APIs, Authentication and modern web technologies.
+- 🎯 Aspiring to grow as a Full Stack Developer and contribute to impactful projects.
 
 ---
 
-<img src="./stack.svg" width="100%" alt="Technology Stack"/>
+<!-- TECH STACK -->
 
-## 🛠️ Technical Skills
+## 🛠️ Tech Stack & Tools
 
-| Category | Technologies |
-|---|---|
-| Frontend | HTML5, CSS3, JavaScript, React.js |
-| Styling | Tailwind CSS, Bootstrap |
-| Backend | Node.js, Express.js |
-| Database | MongoDB |
-| API Development | REST APIs |
-| Tools | Git, GitHub, Postman, VS Code |
+### 🎨 Frontend Development
 
----
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap" />
+</p>
 
-## 🚀 Featured Projects
+### ⚙️ Backend Development
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
+</p>
 
-### 🛍️ MERN E-commerce Application
+### 🔧 Tools & Technologies
 
-A full-stack shopping application with modern e-commerce functionality.
-
-**Key Features**
-- User Authentication
-- Product Listing
-- Shopping Cart & Wishlist
-- Address Management
-- Checkout & Order Management
-- Cash on Delivery
-- Razorpay Payment Integration
-
-**Tech Stack:** React.js, Node.js, Express.js, MongoDB
-
-**Status:** In Progress
-
-</td>
-<td width="50%" valign="top">
-
-### 💼 Personal Portfolio
-
-A personal developer portfolio showcasing my skills, projects and development journey.
-
-**Key Features**
-- Responsive Design
-- Modern UI
-- Smooth Animations
-- Skills Showcase
-- Project Gallery
-- Contact Section
-
-**Tech Stack:** React.js, Tailwind CSS, Framer Motion
-
-**Status:** In Progress
-
-</td>
-</tr>
-</table>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode" />
+</p>
 
 ---
 
-<img src="./id-dashboard.svg" width="100%" alt="Developer Dashboard"/>
+<!-- GITHUB STATISTICS -->
 
-## 📊 GitHub Statistics
+## 📊 GitHub Analytics
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Srimathi-107&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Statistics"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Srimathi-107&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
-
-<br/>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=Srimathi-107&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
-
-</div>
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Srimathi-107&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Srimathi-107&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
 
 ---
 
-## 🌆 3D GitHub Contribution City
+## 🔥 Contribution Streak
 
-<div align="center">
-
-<img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D GitHub Contribution Graph"/>
-
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Srimathi-107&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
 ---
 
-<img src="./connect.svg" width="100%" alt="Connect With Me"/>
+<!-- CONTRIBUTION GRAPH -->
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Srimathi-107&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Graph" />
+</p>
+
+---
+
+<!-- CONNECT -->
 
 ## 🤝 Let's Connect
 
-<div align="center">
+<p align="center">
+  <a href="https://www.linkedin.com/in/srimathi-mern-stack-developer/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:ksangeethaksrimathi@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/Srimathi-107">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
-I'm always interested in learning, collaborating and exploring new opportunities.
+---
 
-<a href="https://github.com/Srimathi-107">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/srimathi-mern-stack-developer/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<!-- DEVELOPER QUOTE -->
 
-<br/><br/>
+## 💭 Developer Quote
 
-**Thanks for visiting my profile!** 💗
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Developer Quote" />
+</p>
 
-*Keep Learning | Keep Building | Keep Growing*
+---
 
-</div>
+<h3 align="center">
+  💻 Code | Learn | Build | Repeat 🚀
+</h3>
+
+<p align="center">
+  <i>Thanks for visiting my GitHub profile! Have a great day! 😊</i>
+</p>
