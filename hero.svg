@@ -1,166 +1,104 @@
 
-<svg xmlns="http://www.w3.org/2000/svg"
-     xmlns:xlink="http://www.w3.org/1999/xlink"
-     width="1200" height="430"
-     viewBox="0 0 1200 430"
-     role="img">
+<h1 align="center">Hi 👋, I'm Srimathi K</h1>
 
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0d0e16"/>
-      <stop offset="100%" stop-color="#17152a"/>
-    </linearGradient>
+<h3 align="center">
+  MERN Stack Developer | React.js Developer | CSE Graduate
+</h3>
 
-    <linearGradient id="aurora" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#22d3ee"/>
-      <stop offset="50%" stop-color="#a78bfa"/>
-      <stop offset="100%" stop-color="#f472b6"/>
-    </linearGradient>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=F75C7E&center=true&vCenter=true&width=600&lines=Passionate+Full+Stack+Developer;Building+Modern+Web+Applications;Learning+%7C+Building+%7C+Growing" alt="Typing SVG" />
+</p>
 
-    <radialGradient id="glow">
-      <stop offset="0%" stop-color="#a78bfa" stop-opacity=".28"/>
-      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
-    </radialGradient>
+<p align="center">
+  <a href="https://github.com/Srimathi-K-107">
+    <img src="https://komarev.com/ghpvc/?username=Srimathi-107&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile Views" />
+  </a>
+</p>
 
-    <clipPath id="portraitClip">
-      <rect x="790" y="48" width="345" height="335" rx="28"/>
-    </clipPath>
+---
 
-    <style>
-      .main {
-        font-family: Arial, sans-serif;
-        fill: #f8fafc;
-      }
+## 👩‍💻 About Me
 
-      .muted {
-        font-family: Arial, sans-serif;
-        fill: #a1a1aa;
-      }
+- 🎓 Computer Science and Engineering Graduate (2026)
+- 💻 Passionate about Full Stack Web Development
+- 🚀 Interested in building responsive and user-friendly web applications
+- 🌱 Currently improving my skills in React.js, Node.js and MongoDB
+- 💡 Enjoy learning new technologies and solving problems
+- 🎯 Looking for opportunities as a Junior MERN Stack / React Developer
+- 📍 Based in India
 
-      .enter {
-        animation: reveal 1.2s ease-out both;
-      }
+---
 
-      .pulse {
-        animation: pulse 1.5s infinite;
-      }
+## 🛠️ Tech Stack & Tools
 
-      .float {
-        animation: float 4s ease-in-out infinite;
-      }
+### Frontend Development
 
-      .shine {
-        animation: shine 4s linear infinite;
-      }
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap" />
+</p>
 
-      @keyframes reveal {
-        from { opacity: 0; transform: translateY(22px); }
-        to { opacity: 1; transform: translateY(0); }
-      }
+### Backend Development
 
-      @keyframes pulse {
-        50% { opacity: .35; }
-      }
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
+</p>
 
-      @keyframes float {
-        50% { transform: translateY(-9px); }
-      }
+### Tools & Technologies
 
-      @keyframes shine {
-        0% { transform: translateX(-180px); opacity: 0; }
-        50% { opacity: .5; }
-        100% { transform: translateX(180px); opacity: 0; }
-      }
-    </style>
-  </defs>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode" />
+</p>
 
-  <!-- Background -->
-  <rect width="1200" height="430" rx="28" fill="url(#bg)"/>
+---
 
-  <circle cx="960" cy="180" r="270" fill="url(#glow)"/>
+## 🚀 Projects
 
-  <!-- Decorative lines -->
-  <path d="M0 380 Q300 320 600 390 T1200 350"
-        stroke="#22d3ee" stroke-opacity=".12"
-        fill="none" stroke-width="2"/>
+### 🛒 MERN Stack E-Commerce Application
+- Developing a full-stack shopping application.
+- Implementing authentication, product management, cart and wishlist features.
+- Working on checkout and payment integration.
+- Tech Stack: React.js, Node.js, Express.js, MongoDB.
 
-  <rect x="24" y="24" width="1152" height="382"
-        rx="22" fill="none"
-        stroke="url(#aurora)" stroke-opacity=".35"/>
+### 🌐 Personal Portfolio Website
+- A personal portfolio showcasing my skills and projects.
+- Responsive UI with modern design and animations.
+- Tech Stack: React.js, Tailwind CSS, Framer Motion.
 
-  <!-- Availability -->
-  <g class="enter">
-    <circle cx="85" cy="90" r="6" fill="#22c55e" class="pulse"/>
-    <text x="103" y="95" font-size="14"
-          fill="#86efac" class="main">
-      OPEN TO OPPORTUNITIES
-    </text>
-  </g>
 
-  <!-- Intro -->
-  <g class="enter">
-    <text x="75" y="160" class="muted" font-size="22">
-      Hello World! I'm
-    </text>
+## 📊 GitHub Statistics
 
-    <text x="75" y="222" class="main"
-          font-size="54" font-weight="bold">
-      Srimathi K.
-    </text>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Srimathi-107&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Srimathi-107&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
 
-    <rect x="75" y="239" width="350" height="4"
-          rx="2" fill="url(#aurora)"/>
+---
 
-    <text x="75" y="285" font-size="25"
-          fill="#22d3ee" class="main">
-      MERN Stack Developer
-    </text>
+## 🔥 GitHub Contribution Streak
 
-    <text x="75" y="325" font-size="16" class="muted">
-      Building responsive web applications
-    </text>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Srimathi-107&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
-    <text x="75" y="350" font-size="16" class="muted">
-      and turning ideas into digital experiences.
-    </text>
-  </g>
+---
 
-  <!-- Location -->
-  <g class="enter">
-    <text x="75" y="385" font-size="14" fill="#a78bfa">
-      ERODE, TAMIL NADU, INDIA
-    </text>
-  </g>
+## 🤝 Connect With Me
 
-  <!-- Character -->
-  <g class="float">
-    <rect x="790" y="48" width="345" height="335"
-          rx="28" fill="#19182b"
-          stroke="url(#aurora)" stroke-width="2"/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/srimathi-mern-stack-developer/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://github.com/Srimathi-K-107" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
-    <image
-      x="790" y="48" width="345" height="335"
-      xlink:href="assets/character-id.png"
-      preserveAspectRatio="xMidYMid meet"
-      clip-path="url(#portraitClip)"/>
+---
 
-    <rect x="790" y="48" width="345" height="335"
-          rx="28" fill="none"
-          stroke="#22d3ee" stroke-opacity=".35"/>
+<h3 align="center">
+  💻 "Code. Learn. Build. Repeat."
+</h3>
 
-    <rect x="790" y="48" width="345" height="335"
-          rx="28" fill="url(#aurora)"
-          opacity="0">
-      <animate attributeName="opacity"
-               values="0;0.08;0"
-               dur="4s" repeatCount="indefinite"/>
-    </rect>
-  </g>
-
-  <!-- Footer label -->
-  <text x="800" y="400" font-size="11"
-        fill="#71717a" class="main">
-    DESIGNED WITH PASSION · BUILT WITH CODE
-  </text>
-
-</svg>
+<p align="center">
+  Thanks for visiting my profile! 😊
+</p>
